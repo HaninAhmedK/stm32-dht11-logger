@@ -1,0 +1,2 @@
+../Core/Src/dht11.c:13:13:DHT11_setPinMode	1
+../Core/Src/dht11.c:25:9:DHT11_readData	13

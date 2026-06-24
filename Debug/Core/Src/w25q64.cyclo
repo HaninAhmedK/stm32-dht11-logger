@@ -1,0 +1,9 @@
+../Core/Src/w25q64.c:13:13:cs_low	1
+../Core/Src/w25q64.c:17:13:cs_high	1
+../Core/Src/w25q64.c:21:10:W25Q_readJEDC_ID	1
+../Core/Src/w25q64.c:36:6:W25Q_writeEnable	1
+../Core/Src/w25q64.c:44:6:W25Q_waitForWriteEnd	2
+../Core/Src/w25q64.c:60:6:W25Q_eraseSector	1
+../Core/Src/w25q64.c:79:6:W25Q_readData	1
+../Core/Src/w25q64.c:96:6:W25Q_writePage	2
+../Core/Src/w25q64.c:122:10:W25Q_findFirstEmptyAddress	12
